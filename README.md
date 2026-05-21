@@ -8,13 +8,13 @@ A minimal command-line greeter written in Python.
 python greet.py <name>
 ```
 
-## Exmaple
+## Example
 
 ```
 $ python greet.py World
 Hello, World!
 ```
 
-## Requirments
+## Requirements
 
 - Python 3.8+
